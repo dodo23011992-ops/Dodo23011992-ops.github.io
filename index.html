@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Never Miss a Job — Missed-Call Text-Back for Plumbers &amp; HVAC</title>
+<meta name="description" content="Every missed call gets an instant text back. Every web lead answered in under 60 seconds. Done for you in 48 hours, no contract.">
+<style>
+:root{--ink:#0b1f33;--blue:#0b6bcb;--accent:#ff7a1a;--bg:#f6f9fc;--card:#fff;--mut:#5a6b7a}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+header{background:var(--ink);color:#fff;padding:14px 0}header .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:20px}.logo span{color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:#fff;border:0;border-radius:10px;padding:13px 24px;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none}
+.btn:hover{filter:brightness(1.07)}
+.hero{padding:64px 0 48px;text-align:center}
+.hero h1{font-size:clamp(32px,5.5vw,54px);line-height:1.1;margin:0 0 16px}
+.hero h1 em{color:var(--blue);font-style:normal}
+.hero p{font-size:19px;color:var(--mut);max-width:680px;margin:0 auto 28px}
+.badges{color:var(--mut);font-size:14px;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:36px 0}
+.card{background:var(--card);border:1px solid #e2eaf2;border-radius:14px;padding:24px}
+.card h3{margin:0 0 8px;font-size:18px}.card p{margin:0;color:var(--mut)}
+.num{font-size:34px;font-weight:800;color:var(--blue)}
+section{padding:44px 0}h2{font-size:30px;margin:0 0 10px;text-align:center}
+.sub{text-align:center;color:var(--mut);max-width:640px;margin:0 auto 28px}
+.calc{background:var(--ink);color:#fff;border-radius:18px;padding:32px}
+.calc label{display:block;margin:14px 0 4px;font-weight:600}
+.calc input[type=range]{width:100%}
+.calc .out{font-size:20px;margin-top:20px}.calc .out b{color:var(--accent);font-size:30px}
+.phone{max-width:340px;margin:0 auto;background:#fff;border:2px solid #dbe5ee;border-radius:26px;padding:18px;box-shadow:0 12px 32px rgba(11,31,51,.12)}
+.bubble{background:#e9f3fd;border-radius:16px;padding:12px 14px;margin:10px 0;font-size:15px}
+.bubble.me{background:#e7f7e9;text-align:right}
+.missed{color:#c0392b;font-weight:700;text-align:center;font-size:14px}
+.price{background:var(--card);border:2px solid var(--blue);border-radius:18px;padding:34px;text-align:center;max-width:520px;margin:0 auto}
+.price .big{font-size:52px;font-weight:800}.price ul{text-align:left;max-width:360px;margin:18px auto;color:var(--mut)}
+details{background:var(--card);border:1px solid #e2eaf2;border-radius:12px;padding:16px 20px;margin:10px auto;max-width:760px}
+summary{font-weight:700;cursor:pointer}details p{color:var(--mut)}
+footer{background:var(--ink);color:#cfe0ef;padding:30px 0;text-align:center;font-size:14px}
+form.lead{display:grid;gap:10px;max-width:460px;margin:0 auto}
+form.lead input,form.lead textarea{padding:13px;border:1px solid #cfdce8;border-radius:10px;font-size:16px;width:100%}
+#demo-result,#lead-result{text-align:center;font-weight:600;margin-top:14px;min-height:24px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="logo">Never Miss <span>a Job</span></div>
+<a class="btn" href="#pilot">Start 30-day pilot</a></div></header>
+
+<div class="hero wrap">
+  <h1>You're under a sink.<br>The phone rings. <em>That job just went to your competitor.</em></h1>
+  <p>Never Miss a Job texts back every missed call in under 60 seconds, answers every
+     website lead instantly, and asks happy customers for Google reviews — automatically,
+     while your crew keeps working.</p>
+  <a class="btn" href="#demo">See the live demo</a>
+  <div class="badges">Done for you in 48 hours &middot; No contract &middot; Keep your number</div>
+</div>
+
+<div class="wrap grid">
+  <div class="card"><div class="num">60 sec</div><h3>Missed-call text-back</h3>
+    <p>Call goes unanswered? The customer instantly gets a text from your company.
+       The conversation starts before they dial the next plumber.</p></div>
+  <div class="card"><div class="num">&lt; 1 min</div><h3>Speed-to-lead</h3>
+    <p>Website form filled at 9 pm? They get a reply in under a minute and you get
+       an alert. First to respond wins the job.</p></div>
+  <div class="card"><div class="num">★ 5.0</div><h3>Review requests</h3>
+    <p>After every finished job, an automatic text asks for a Google review.
+       More reviews = more calls = more jobs.</p></div>
+  <div class="card"><div class="num">1 report</div><h3>Monthly proof</h3>
+    <p>Every month you see exactly how many conversations we rescued and what
+       they were worth. If it doesn't pay, cancel anytime.</p></div>
+</div>
+
+<section class="wrap" id="calculator">
+  <h2>What are missed calls costing you?</h2>
+  <p class="sub">Drag the sliders. One saved repair pays for the whole month.</p>
+  <div class="calc">
+    <label>Missed calls per week: <span id="mc-v">8</span></label>
+    <input type="range" id="mc" min="1" max="40" value="8">
+    <label>Average job value ($): <span id="jv-v">340</span></label>
+    <input type="range" id="jv" min="100" max="2000" step="10" value="340">
+    <label>Share of callers who book with whoever answers first: <span id="sh-v">50</span>%</label>
+    <input type="range" id="sh" min="10" max="90" value="50">
+    <div class="out">You're likely losing <b id="loss">$5,893</b> per month in jobs
+      that called you first.</div>
+  </div>
+</section>
+
+<section class="wrap" id="demo">
+  <h2>Live demo</h2>
+  <p class="sub">This is exactly what your customer sees, seconds after you miss their call.</p>
+  <div class="phone">
+    <div class="missed">📞 Missed call — 2:14 PM</div>
+    <div class="bubble">Hi, this is Demo Plumbing Co. — sorry we missed your call, we're
+      probably under a sink! Reply here with what you need and we'll get right back to you.
+      For emergencies reply URGENT.</div>
+    <div class="bubble me">Water heater leaking, can someone come today?</div>
+    <div class="bubble">On it — a tech can be there between 4–6 pm. Does that work?</div>
+  </div>
+  <p style="text-align:center;margin-top:22px">
+    <button class="btn" id="demo-btn">Run the demo on our test number</button></p>
+  <div id="demo-result"></div>
+</section>
+
+<section class="wrap" id="pilot">
+  <h2>Simple pricing</h2>
+  <p class="sub">Start with a paid 30-day pilot. Setup included. No contract, cancel anytime.</p>
+  <div class="price">
+    <div class="big">$297</div>
+    <div>30-day pilot, then $297/month</div>
+    <ul>
+      <li>Missed-call text-back (unlimited)</li>
+      <li>Speed-to-lead for your website form</li>
+      <li>Google review requests after each job</li>
+      <li>Instant new-lead alerts to your phone</li>
+      <li>Monthly rescued-jobs report</li>
+      <li>Live in 48 hours, keep your number</li>
+    </ul>
+    <p><b>Guarantee:</b> if we don't start real customer conversations in your first
+       30 days, the next month is free.</p>
+  </div>
+  <h2 style="margin-top:44px">Book your pilot</h2>
+  <p class="sub">Tell us where to reach you — we reply fast, usually the same day.</p>
+  <form class="lead" id="lead-form">
+    <input name="name" placeholder="Your name" required>
+    <input name="phone" placeholder="Mobile number" required>
+    <input name="email" type="email" placeholder="Email">
+    <textarea name="message" placeholder="Company name + how many missed calls a week?"></textarea>
+    <button class="btn" type="submit">Start my 30-day pilot</button>
+  </form>
+  <div id="lead-result"></div>
+</section>
+
+<section class="wrap">
+  <h2>Questions</h2>
+  <details><summary>Do I have to change my phone number?</summary>
+    <p>No. We add a texting layer to your existing setup. Customers keep calling the
+       number on your vans and Google profile.</p></details>
+  <details><summary>What if I already use Jobber / Housecall Pro?</summary>
+    <p>Great — we plug into your workflow and send every rescued lead where you
+       already work. We sell the done-for-you setup and the monthly proof, not another app to learn.</p></details>
+  <details><summary>How fast is it live?</summary>
+    <p>48 hours from signup. We configure everything; you approve the message wording.</p></details>
+  <details><summary>Is there a contract?</summary>
+    <p>No. Month to month, cancel anytime. Annual plans get two months free.</p></details>
+  <details><summary>What does one saved job cover?</summary>
+    <p>An average plumbing repair is about $340 and a water-heater replacement
+       $1,300–$5,500. One rescued job a month more than pays for the service.</p></details>
+</section>
+
+<footer>Never Miss a Job — built for plumbing &amp; HVAC crews who'd rather be on the tools than on the phone.</footer>
+
+<script>
+const $=id=>document.getElementById(id);
+function calc(){
+  const mc=+$('mc').value,jv=+$('jv').value,sh=+$('sh').value;
+  $('mc-v').textContent=mc;$('jv-v').textContent=jv;$('sh-v').textContent=sh;
+  const loss=Math.round(mc*4.33*(sh/100)*jv);
+  $('loss').textContent='$'+loss.toLocaleString('en-US');
+}
+['mc','jv','sh'].forEach(id=>$(id).addEventListener('input',calc));calc();
+
+$('demo-btn').addEventListener('click',()=>{
+  $('demo-result').textContent='That\'s the text your customer gets in under 60 seconds. Want it on your number? Email hello@nevermissajob.online';
+});
+
+$('lead-form').addEventListener('submit',(e)=>{
+  e.preventDefault();
+  const f=Object.fromEntries(new FormData(e.target));
+  const body=encodeURIComponent('Name: '+(f.name||'')+'\nPhone: '+(f.phone||'')+'\nEmail: '+(f.email||'')+'\n\n'+(f.message||''));
+  window.location.href='mailto:hello@nevermissajob.online?subject='+encodeURIComponent('30-day pilot — Never Miss a Job')+'&body='+body;
+  $('lead-result').textContent='Opening your email app — just hit send and we reply fast.';
+});
+</script>
+</body>
+</html>
